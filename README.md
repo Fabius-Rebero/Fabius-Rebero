@@ -7,6 +7,6 @@ My experience includes BESS operational analysis, battery testing, and working w
 My current interests include:
 - Battery state estimation, degradation, and performance analysis.
 - Current distribution in parallel-connected cells, combining modeling with experimental measurements.
-- Reliable ML workflows and software for energy applications.
+- Reliable ML workflows and software for energy storage applications.
 
 I’m developing my foundations in programming, probability, and machine learning while connecting them to practical battery engineering problems.
