@@ -1,12 +1,9 @@
-# Hi, I’m Fabius Rebero.
+# Fabius Rebero
 
-I’m an Electrical and Computer Engineering master’s student at Carnegie Mellon University Africa, focused on battery intelligence: combining battery engineering, data analytics, machine learning, and software engineering.
+**Machine Learning Engineer** · M.S. student in Electrical and Computer Engineering at Carnegie Mellon University Africa
 
-My experience includes BESS operational analysis, battery testing, and working with inverter and BMS datasets. I’m interested in developing tools that help turn battery data into useful diagnostics and operational decisions.
+I work on machine learning pipelines, from data preparation and feature engineering through model training, evaluation, and reproducible experiments. My current interests include deep learning, MLOps, and large language model optimization.
 
-My current interests include:
-- Battery state estimation, degradation, and performance analysis.
-- Current distribution in parallel-connected cells, combining modeling with experimental measurements.
-- Reliable ML workflows and software for energy storage applications.
+## Featured project
 
-I’m developing my foundations in programming, probability, and machine learning while connecting them to practical battery engineering problems.
+[Kaggle Titanic Survival Prediction](https://github.com/Fabius-Rebero/Titanic_frebero) compares logistic regression, RBF SVMs, and random forests on a tabular classification task. I evaluated age imputation and passenger features, then packaged the selected SVM as a reproducible scikit-learn pipeline.
